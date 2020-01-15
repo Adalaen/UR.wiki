@@ -13,5 +13,6 @@ GPS what is in range of (user input).
 Accounts
 * Your own top 10.
 * Friends
-* Link to other place to get Friends.
+* Link to other places to get Friends.
+
 Related top 10 recommendations.
