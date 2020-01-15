@@ -2,15 +2,16 @@ Welcome to the U.R. wiki!
 
 ***
 
-Vision:
+# Vision:
 Top 10 list - Everything if we get there.
 
 Starting for the app only with Utah Sites (Not food)
 
 ***
 
-Features:
+# Features:
 GPS what is in range of (user input).
+
 Accounts
 * Your own top 10.
 * Friends
