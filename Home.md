@@ -9,8 +9,10 @@ Starting for the app only with Utah Sites (Not food)
 GPS what top 10 is in range of (user input).
 
 Accounts
-* Your own top 10.
-* Friends
-* Link to other places to get Friends.
+* Your own top 10. Can set permission own who can see.
+* Friends/ who you are following.
+* Generate who you are linked with when you create your account.
+
+Lists have tags.
 
 Related top 10 recommendations.
