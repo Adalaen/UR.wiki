@@ -19,6 +19,7 @@ Accounts
 * Friends/ who you are following.
 * Generate who you are linked with when you create your account.
 * icons/other cosmetics.
+* Comments.
 
 Lists
 * Have tags. Have recommended tags.
@@ -26,6 +27,7 @@ Lists
 * Able to edit them.
 * Can like a list.
 * Can filter lists by tags.
+* Comments.
 
 Use AI to find from your friends a related top 10 recommendations. From the list you like?
 
