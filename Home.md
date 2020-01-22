@@ -17,4 +17,4 @@ Accounts
 
 Lists have tags.
 
-Related top 10 recommendations.
+Use AI to find from your friends a related top 10 recommendations.
