@@ -21,7 +21,7 @@ Accounts
 * icons/other cosmetics.
 
 Lists
-* Have tags.
+* Have tags. Have recommended tags.
 * Icons on list items.
 * Able to edit them.
 * Can like a list.
