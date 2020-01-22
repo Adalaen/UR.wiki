@@ -10,6 +10,8 @@ Starting for the app only with Utah Sites (Not food)
 # Features
 GPS what top 10 is in range of (user input).
 
+Database to hold all accounts and other info.
+
 Map in-app.
 
 Accounts
@@ -19,5 +21,6 @@ Accounts
 * icons/other cosmetics.
 
 Lists have tags.
+Icons on list items.
 
 Use AI to find from your friends a related top 10 recommendations.
