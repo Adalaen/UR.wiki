@@ -31,4 +31,4 @@ Lists
 
 Use AI to find from your friends a related top 10 recommendations. From the list you like?
 
-Filter/Sesrore word content.
+Filter/Sensor word content.
