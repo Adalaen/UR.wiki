@@ -21,6 +21,7 @@ Accounts
 * icons/other cosmetics.
 
 Lists have tags.
+
 Icons on list items.
 
 Use AI to find from your friends a related top 10 recommendations.
