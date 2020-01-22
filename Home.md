@@ -14,6 +14,7 @@ Accounts
 * Your own top 10. Can set permission own who can see.
 * Friends/ who you are following.
 * Generate who you are linked with when you create your account.
+* icons/other cosmetic.
 
 Lists have tags.
 
