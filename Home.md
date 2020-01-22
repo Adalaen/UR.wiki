@@ -20,8 +20,9 @@ Accounts
 * Generate who you are linked with when you create your account.
 * icons/other cosmetics.
 
-Lists have tags.
-
-Icons on list items.
+Lists
+* Have tags.
+* Icons on list items.
+* Able to edit them.
 
 Use AI to find from your friends a related top 10 recommendations.
