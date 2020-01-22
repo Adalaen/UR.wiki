@@ -25,5 +25,8 @@ Lists
 * Icons on list items.
 * Able to edit them.
 * Can like a list.
+* Can filter lists by tags.
 
 Use AI to find from your friends a related top 10 recommendations. From the list you like?
+
+Filter/Sesrore word content.
