@@ -10,11 +10,13 @@ Starting for the app only with Utah Sites (Not food)
 # Features
 GPS what top 10 is in range of (user input).
 
+Map in-app.
+
 Accounts
 * Your own top 10. Can set permission own who can see.
 * Friends/ who you are following.
 * Generate who you are linked with when you create your account.
-* icons/other cosmetic.
+* icons/other cosmetics.
 
 Lists have tags.
 
