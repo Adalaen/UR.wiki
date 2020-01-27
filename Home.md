@@ -7,7 +7,7 @@ Top 10 list - Everything if we get there.
 
 Starting for the app only with Utah Sites (Not food)
 
-# Features
+# Features Planed
 GPS what top 10 is in range of (user input).
 
 Database to hold all accounts and other info.
