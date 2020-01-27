@@ -1,5 +1,3 @@
-# Account info.
-
 Account ID
 
 Password
