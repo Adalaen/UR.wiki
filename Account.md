@@ -1,8 +1,11 @@
-account id
+# Account info.
 
-account password
+Account ID
 
+Password
 
-account top 10 lists
+Friends
 
-account friends
+Liks/Follows
+
+Top 10/lists
