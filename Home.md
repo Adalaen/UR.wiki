@@ -1,7 +1,5 @@
 # Welcome to the U.R. wiki!
 
-https://discord.gg/C8s7g92
-
 # Vision
 [Xamarin](https://dotnet.microsoft.com/apps/xamarin)
 
